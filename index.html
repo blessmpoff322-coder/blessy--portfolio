@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Blessy Margreat Priscilla J — AI & Data Analytics Engineer, Python Developer, and B.Tech AI & Data Science graduate building intelligent systems, AI chatbots, and industrial data quality pipelines.">
+  <title>Blessy Margreat Priscilla J | AI &amp; Data Analytics Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Cinematic Neural Intro Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-core">
+      <div class="intro-logo font-mono">BP<span>.ai</span></div>
+      <div class="intro-status font-mono">INITIALIZING AI &amp; DATA PORTFOLIO</div>
+      <div class="intro-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Side Section Progress Rail -->
+  <nav class="section-rail" id="sectionRail" aria-label="Section quick progress rail">
+    <a href="#hero" class="rail-dot active" data-label="00 Hero"><span></span></a>
+    <a href="#about" class="rail-dot" data-label="01 About"><span></span></a>
+    <a href="#experience" class="rail-dot" data-label="02 Experience"><span></span></a>
+    <a href="#projects" class="rail-dot" data-label="03 Dashboard"><span></span></a>
+    <a href="#skills" class="rail-dot" data-label="04 Skills"><span></span></a>
+    <a href="#certificates" class="rail-dot" data-label="05 Certs"><span></span></a>
+    <a href="#education" class="rail-dot" data-label="06 Education"><span></span></a>
+    <a href="#contact" class="rail-dot" data-label="07 Contact"><span></span></a>
+  </nav>
+
+  <!-- Soft Desktop Cursor Ambient Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-1"></div>
+    <div class="aurora-orb aurora-2"></div>
+    <div class="aurora-orb aurora-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Floating Glass Navigation -->
+  <header class="navbar-wrap" id="navbar">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Blessy Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">BP</span>
+        <span class="brand-text">Blessy<span class="brand-dot">.ai</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="#about" class="nav-link" data-num="01"
+            data-desc="Bio, 8.7 CGPA metrics &amp; live Data Quality telemetry demo">
+            <span>About</span>
+          </a>
+        </li>
+        <li>
+          <a href="#experience" class="nav-link" data-num="02"
+            data-desc="Industrial AI at Sustainabyte, mentorship &amp; analytics roles">
+            <span>Experience</span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="nav-link" data-num="03"
+            data-desc="9 interactive AI, GenAI, ML, BI &amp; full-stack builds">
+            <span>Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="nav-link" data-num="04"
+            data-desc="GenAI orchestration, deep learning, BI &amp; Python stack">
+            <span>Skills</span>
+          </a>
+        </li>
+        <li>
+          <a href="#certificates" class="nav-link" data-num="05"
+            data-desc="8 verified credentials with interactive HD lightbox">
+            <span>Certifications</span>
+          </a>
+        </li>
+        <li>
+          <a href="#education" class="nav-link" data-num="06"
+            data-desc="B.Tech AI &amp; Data Science degree and academic honors">
+            <span>Education</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="nav-link" data-num="07"
+            data-desc="One-click contact copy, LinkedIn &amp; direct email composer">
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="cmdTrigger" type="button" aria-label="Open section directory and quick menu"
+          title="Open Menu Guide (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-label">Menu</span>
+          <kbd class="font-mono">⌘K</kbd>
+        </button>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark theme"
+          title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank" rel="noopener noreferrer"
+          class="icon-btn linkedin-nav-btn" aria-label="Open LinkedIn Profile" title="Open LinkedIn Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
+
+        <a href="Blessy%20Margreat%20Priscilla%20J%20-AiMl.docx" download="Blessy Margreat Priscilla J -AiMl.docx"
+          class="btn btn-sm btn-primary nav-cta magnetic-btn" title="Download New AI &amp; DS Resume (.docx)">
+          <span>AI &amp; DS Resume</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button class="hamburger" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Floating Hover Description Tooltip for Desktop Menu -->
+    <div class="nav-tooltip" id="navTooltip" role="status" aria-hidden="true">
+      <span class="nav-tooltip-num font-mono" id="navTooltipNum">01</span>
+      <span class="nav-tooltip-text" id="navTooltipText">Explore section details</span>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer with Section Descriptions -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-head">
+        <span class="font-mono">NAVIGATION GUIDE</span>
+        <p>Select any section to jump directly</p>
+      </div>
+      <div class="mobile-links-list">
+        <a href="#about" class="mobile-link">
+          <span class="mobile-num font-mono">01</span>
+          <div>
+            <strong>About &amp; Overview</strong>
+            <small>Bio, 8.7 CGPA stats &amp; live Data Quality simulator</small>
+          </div>
+        </a>
+        <a href="#experience" class="mobile-link">
+          <span class="mobile-num font-mono">02</span>
+          <div>
+            <strong>Experience</strong>
+            <small>Sustainabyte AI Trainee, Goxler &amp; analytics history</small>
+          </div>
+        </a>
+        <a href="#projects" class="mobile-link">
+          <span class="mobile-num font-mono">03</span>
+          <div>
+            <strong>Featured Projects</strong>
+            <small>9 AI chatbots, ML pipelines, BI &amp; full-stack apps</small>
+          </div>
+        </a>
+        <a href="#skills" class="mobile-link">
+          <span class="mobile-num font-mono">04</span>
+          <div>
+            <strong>Technical Skills</strong>
+            <small>LangChain, PyTorch, InfluxDB, Power BI &amp; FastAPI</small>
+          </div>
+        </a>
+        <a href="#certificates" class="mobile-link">
+          <span class="mobile-num font-mono">05</span>
+          <div>
+            <strong>Certifications</strong>
+            <small>8 verified credentials with interactive gallery view</small>
+          </div>
+        </a>
+        <a href="#education" class="mobile-link">
+          <span class="mobile-num font-mono">06</span>
+          <div>
+            <strong>Education</strong>
+            <small>B.Tech AI &amp; Data Science plus school milestones</small>
+          </div>
+        </a>
+        <a href="#contact" class="mobile-link">
+          <span class="mobile-num font-mono">07</span>
+          <div>
+            <strong>Contact &amp; Connect</strong>
+            <small>Email, phone, LinkedIn &amp; quick message form</small>
+          </div>
+        </a>
+      </div>
+      <div class="mobile-drawer-actions">
+        <a href="Blessy%20Margreat%20Priscilla%20J%20-AiMl.docx" download="Blessy Margreat Priscilla J -AiMl.docx"
+          class="btn btn-primary">Download AI &amp; DS Resume</a>
+        <button type="button" class="btn btn-glass" data-open-resume>View Resume &amp; Cover Letter</button>
+        <a href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank" rel="noopener noreferrer"
+          class="btn btn-ghost">Open LinkedIn Profile ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to AI/ML, Data Analytics &amp; Python Roles</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="gradient-text">Blessy Margreat Priscilla J</span>
+          </h1>
+
+          <div class="role-rotator reveal" aria-live="polite">
+            <span class="role-prefix font-mono">&gt;_</span>
+            <span id="typedRole" class="typed-role">AI &amp; Data Analytics Engineer</span>
+            <span class="cursor-blink" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-subtitle reveal">
+            B.Tech Artificial Intelligence &amp; Data Science graduate (<strong>8.7 CGPA</strong>) crafting
+            <strong>AI-powered chatbots</strong>, <strong>industrial Data Quality Engines</strong>,
+            time-series pipelines in <strong>InfluxDB</strong>, and full-stack web experiences.
+          </p>
+
+          <div class="hero-cta-group reveal">
+            <a href="#projects" class="btn btn-primary btn-glow magnetic-btn">
+              <span>Projects Dashboard</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="Blessy%20Margreat%20Priscilla%20J%20-AiMl.docx" download="Blessy Margreat Priscilla J -AiMl.docx"
+              class="btn btn-glass magnetic-btn" title="Download New AI &amp; DS Resume (.docx)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download AI &amp; DS Resume</span>
+            </a>
+
+            <button type="button" class="btn btn-ghost" id="openResumeModalBtn" data-open-resume>
+              <span>Preview / Print Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank" rel="noopener noreferrer"
+              class="social-chip social-linkedin">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn Profile ↗</span>
+            </a>
+
+            <a href="mailto:blessmpoff322@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>blessmpoff322@gmail.com</span>
+            </a>
+
+            <span class="social-chip static-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Tamil Nadu, India</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 3D Holographic Tilt Profile Showcase -->
+        <div class="hero-visual reveal">
+          <div class="hero-orbit-ring" aria-hidden="true">
+            <span class="orbit-node orbit-n1 font-mono">Python</span>
+            <span class="orbit-node orbit-n2 font-mono">GenAI</span>
+          </div>
+          <div class="hero-orbit-ring hero-orbit-inner" aria-hidden="true">
+            <span class="orbit-node orbit-n3 font-mono">InfluxDB</span>
+            <span class="orbit-node orbit-n4 font-mono">PyTorch</span>
+          </div>
+          <div class="tilt-card" id="heroTiltCard">
+            <div class="tilt-glow" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img src="portrait-hero.jpg" alt="Blessy Margreat Priscilla J executive portrait" width="764" height="1024">
+              <div class="tilt-sheen" id="tiltSheen" aria-hidden="true"></div>
+              <div class="portrait-overlay">
+                <span class="font-mono">AI &amp; DS · Class of 2025</span>
+                <span class="portrait-status">● Active Builder</span>
+              </div>
+            </div>
+
+            <!-- Floating Parallax Badges -->
+            <div class="float-badge badge-top-left">
+              <span class="badge-icon">⚡</span>
+              <div>
+                <small>Sustainabyte</small>
+                <strong>AI &amp; Data Trainee</strong>
+              </div>
+            </div>
+
+            <div class="float-badge badge-bottom-right">
+              <span class="badge-icon">🎓</span>
+              <div>
+                <small>B.Tech AI &amp; DS</small>
+                <strong>8.7 / 10 CGPA</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="mouse-wheel"></span>
+      </a>
+    </section>
+
+    <!-- INFINITE TECH MARQUEE -->
+    <div class="marquee-band" aria-label="Core technical stack">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="tech-pill"><i class="dot-cyan"></i>Python</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>LangChain</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>LangGraph</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>Google GenAI</span>
+          <span class="tech-pill"><i class="dot-pink"></i>PyTorch</span>
+          <span class="tech-pill"><i class="dot-pink"></i>TensorFlow</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>InfluxDB</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>FastAPI</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>Flask</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Power BI</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Tableau</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Zoho Analytics</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>Pandas &amp; NumPy</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>MySQL</span>
+          <span class="tech-pill"><i class="dot-pink"></i>Laravel</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="tech-pill"><i class="dot-cyan"></i>Python</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>LangChain</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>LangGraph</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>Google GenAI</span>
+          <span class="tech-pill"><i class="dot-pink"></i>PyTorch</span>
+          <span class="tech-pill"><i class="dot-pink"></i>TensorFlow</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>InfluxDB</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>FastAPI</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>Flask</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Power BI</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Tableau</span>
+          <span class="tech-pill"><i class="dot-emerald"></i>Zoho Analytics</span>
+          <span class="tech-pill"><i class="dot-cyan"></i>Pandas &amp; NumPy</span>
+          <span class="tech-pill"><i class="dot-indigo"></i>MySQL</span>
+          <span class="tech-pill"><i class="dot-pink"></i>Laravel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: ABOUT BENTO + LIVE DATA QUALITY SIMULATOR -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">01 / PROFILE &amp; OVERVIEW</span>
+          <h2 class="section-title">Engineering Intelligence From Raw Data</h2>
+          <p class="section-lead">
+            An introduction to my engineering philosophy, academic metrics, core competencies, and an interactive
+            simulation of the industrial sensor validation workflows I build in production.
+          </p>
+        </div>
+
+        <div class="bento-about">
+          <article class="bento-card spotlight-card border-beam bento-bio reveal">
+            <div class="bio-profile-head">
+              <img src="profile-linkedin.png" alt="Blessy Margreat Priscilla J LinkedIn portrait" class="bio-avatar">
+              <div class="bio-profile-meta">
+                <span class="card-badge font-mono">PROFESSIONAL SUMMARY</span>
+                <h3>AI &amp; Data Analytics Professional</h3>
+              </div>
+              <a href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank" rel="noopener noreferrer"
+                class="bio-linkedin-pill font-mono">LinkedIn ↗</a>
+            </div>
+            <p>
+              I'm a B.Tech graduate in <strong>Artificial Intelligence and Data Science</strong> (CGPA 8.7/10) with
+              hands-on industrial experience building <strong>AI-powered chatbots</strong>, <strong>sensor Data Quality
+                Engines</strong>, and automated validation pipelines.
+            </p>
+            <p>
+              At <strong>Sustainabyte Technologies</strong>, I engineered workflows that clean, validate, and classify
+              industrial telemetry into valid, warning, and invalid streams before persisting verified records into
+              <strong>InfluxDB</strong> for EMS analytics. Previously, I mentored learners in AI, Data Analytics, and
+              Python at <strong>Goxler Ed Tech</strong> and delivered statistical insights at <strong>Veerana
+                Project's@24</strong>.
+            </p>
+          </article>
+
+          <article class="bento-card spotlight-card bento-stat reveal">
+            <div class="stat-number" data-count="8.7" data-decimals="1">0.0</div>
+            <div class="stat-label">B.Tech CGPA / 10</div>
+            <p class="stat-note">Sengunthar College of Engineering</p>
+          </article>
+
+          <article class="bento-card spotlight-card bento-stat reveal">
+            <div class="stat-number" data-count="9" data-suffix="+">0</div>
+            <div class="stat-label">AI &amp; Full-Stack Projects</div>
+            <p class="stat-note">GenAI, NLP, CNN, SARIMAX &amp; Web</p>
+          </article>
+
+          <article class="bento-card spotlight-card bento-stat reveal">
+            <div class="stat-number" data-count="8" data-suffix="">0</div>
+            <div class="stat-label">Verified Certifications</div>
+            <p class="stat-note">Deep Learning, Cloud, Data &amp; Dev</p>
+          </article>
+
+          <article class="bento-card spotlight-card bento-stat reveal">
+            <div class="stat-number" data-count="4" data-suffix="">0</div>
+            <div class="stat-label">Industry Roles &amp; Training</div>
+            <p class="stat-note">Data Quality, Mentoring &amp; Analytics</p>
+          </article>
+
+          <!-- Interactive Live Industrial Telemetry & Data Quality Simulator -->
+          <article class="bento-card spotlight-card bento-pipeline reveal" aria-label="Interactive Data Quality Pipeline Simulation">
+            <div class="pipeline-head">
+              <div>
+                <span class="card-badge font-mono">LIVE ARCHITECTURE PREVIEW</span>
+                <h3>Industrial Data Quality &amp; AI Stream</h3>
+                <p class="pipeline-desc">Real-time simulation of sensor validation, classification &amp; InfluxDB ingestion.</p>
+              </div>
+              <div class="pipeline-controls">
+                <button class="pipe-btn" id="simulateBurstBtn" type="button">Inject Sensor Anomaly</button>
+                <button class="pipe-btn pipe-btn-ghost" id="togglePipeBtn" type="button" aria-pressed="false">Pause</button>
+              </div>
+            </div>
+
+            <div class="pipeline-flow">
+              <div class="pipe-node">
+                <span class="pipe-node-label font-mono">STAGE 01</span>
+                <strong>Sensor Telemetry</strong>
+                <small id="pipeSensorVal">kWh: 248.4 · Temp: 41.2°C</small>
+              </div>
+              <div class="pipe-connector" aria-hidden="true"><span class="packet"></span></div>
+              <div class="pipe-node pipe-node-accent">
+                <span class="pipe-node-label font-mono">STAGE 02</span>
+                <strong>Data Quality Engine</strong>
+                <small id="pipeRuleVal">Schema &amp; range check OK</small>
+              </div>
+              <div class="pipe-connector" aria-hidden="true"><span class="packet packet-delay"></span></div>
+              <div class="pipe-node">
+                <span class="pipe-node-label font-mono">STAGE 03</span>
+                <strong>InfluxDB &amp; EMS</strong>
+                <small id="pipeStoreVal">Persisted · Zoho Synced</small>
+              </div>
+            </div>
+
+            <div class="pipeline-metrics font-mono">
+              <span class="metric-chip valid">VALID: <strong id="countValid">128</strong></span>
+              <span class="metric-chip warning">WARNING: <strong id="countWarn">14</strong></span>
+              <span class="metric-chip invalid">INVALID: <strong id="countInvalid">5</strong></span>
+              <span class="metric-chip status-tag" id="pipeLastStatus">LAST PACKET: VALID</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card bento-focus reveal">
+            <div class="card-badge font-mono">CORE COMPETENCIES</div>
+            <div class="competency-tags">
+              <span>AI Chatbot Development</span>
+              <span>Industrial Data Quality</span>
+              <span>Sensor Data Classification</span>
+              <span>InfluxDB Pipelines</span>
+              <span>Machine &amp; Deep Learning</span>
+              <span>Power BI &amp; Zoho Analytics</span>
+              <span>NLP &amp; Forecasting</span>
+              <span>Python Backend APIs</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: EXPERIENCE TIMELINE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">02 / CAREER JOURNEY</span>
+          <h2 class="section-title">Professional Experience &amp; Training</h2>
+          <p class="section-lead">
+            A chronological track record spanning industrial AI data pipelines, technical instruction, statistical
+            data analytics, and enterprise networking foundations.
+          </p>
+        </div>
+
+        <div class="exp-layout">
+          <aside class="exp-spotlight reveal">
+            <div class="exp-visual-card spotlight-card border-beam">
+              <div class="exp-photo-frame">
+                <img src="portrait-workspace.jpg" alt="Blessy working on AI and data analytics workflows at her engineering desk"
+                  width="767" height="1024" loading="lazy">
+                <div class="exp-photo-overlay">
+                  <span class="exp-live-pill font-mono"><i class="pulse-dot"></i> APPLIED AI &amp; DATA ENGINEERING</span>
+                  <h3>Building Real-World Systems</h3>
+                  <p>From industrial sensor validation &amp; InfluxDB pipelines to LLM chatbot orchestration and technical mentorship.</p>
+                </div>
+              </div>
+              <div class="exp-mini-stats font-mono">
+                <div><strong>6 mos</strong><span>Sustainabyte AI</span></div>
+                <div><strong>1.5 yrs</strong><span>Goxler Mentorship</span></div>
+                <div><strong>4</strong><span>Industry Roles</span></div>
+              </div>
+            </div>
+          </aside>
+
+          <div class="timeline" id="experienceTimeline">
+          <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card border-beam">
+              <div class="timeline-meta">
+                <span class="timeline-date font-mono">May 2026 – Nov 2026 · 6 mos</span>
+                <span class="timeline-tag tag-live">Industrial AI</span>
+              </div>
+              <h3>AI &amp; Data Analytics Trainee</h3>
+              <p class="timeline-org">Sustainabyte Technologies</p>
+              <ul class="timeline-list">
+                <li>Built AI-powered chatbot workflows and data integration pipelines supporting real-time user queries.
+                </li>
+                <li>Engineered an industrial <strong>Data Quality Engine</strong> to detect missing, duplicate,
+                  inconsistent, or invalid sensor readings.</li>
+                <li>Implemented classification pipelines sorting records into <code>valid</code>, <code>warning</code>,
+                  and <code>invalid</code> categories.</li>
+                <li>Stored verified industrial data in local <strong>InfluxDB</strong> and supported EMS dashboards with
+                  Python and Zoho Analytics.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-date font-mono">May 2024 – Nov 2025</span>
+                <span class="timeline-tag">Mentorship &amp; Dev</span>
+              </div>
+              <h3>Software Developer</h3>
+              <p class="timeline-org">Goxler Ed Tech</p>
+              <ul class="timeline-list">
+                <li>Mentored learners in Artificial Intelligence, Data Analytics, and Python through guided sessions and
+                  hands-on projects.</li>
+                <li>Translated core programming and data concepts into practical exercises, strengthening learner
+                  technical mastery.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-date font-mono">2023 – 2024</span>
+                <span class="timeline-tag">Analytics</span>
+              </div>
+              <h3>Data Analyst</h3>
+              <p class="timeline-org">Veerana Project's@24</p>
+              <ul class="timeline-list">
+                <li>Analyzed raw datasets to uncover actionable patterns and support data-driven decision-making.</li>
+                <li>Applied statistical analysis, visualization, and predictive modeling to communicate business
+                  insights clearly.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-date font-mono">Nov 2023</span>
+                <span class="timeline-tag">In-Plant Training</span>
+              </div>
+              <h3>IT Consulting &amp; Networking Trainee</h3>
+              <p class="timeline-org">SYSTECH</p>
+              <ul class="timeline-list">
+                <li>Gained practical exposure to hardware, network architecture, software deployment, and defending
+                  networks against attacks.</li>
+              </ul>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: INTERACTIVE PROJECT ANALYTICS DASHBOARD -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">03 / PROJECT DASHBOARD</span>
+          <h2 class="section-title">Engineering &amp; Analytics Dashboard</h2>
+          <p class="section-lead">
+            Explore all 9 production AI, Machine Learning, Business Intelligence, and Full-Stack builds inside an
+            interactive project workspace—filter by domain, search stacks, switch views, or inspect full architecture KPIs.
+          </p>
+        </div>
+
+        <div class="dash-shell spotlight-card reveal">
+          <!-- Dashboard Top Bar -->
+          <div class="dash-topbar">
+            <div class="dash-breadcrumb font-mono">
+              <span class="dash-dot" aria-hidden="true"></span>
+              <span>workspace / blessy-ai-ds / <strong>projects-dashboard</strong></span>
+            </div>
+
+            <div class="dash-controls">
+              <div class="dash-search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input type="search" id="projectSearch" placeholder="Search projects, models, or tools..."
+                  aria-label="Search projects">
+              </div>
+
+              <div class="dash-view-switch" role="group" aria-label="Switch dashboard view">
+                <button type="button" class="view-btn active" data-view="grid" aria-pressed="true">Grid</button>
+                <button type="button" class="view-btn" data-view="table" aria-pressed="false">Table</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dashboard KPI Summary Row -->
+          <div class="dash-kpis">
+            <div class="dash-kpi-card">
+              <div class="kpi-top font-mono">
+                <span>TOTAL BUILDS</span>
+                <span class="kpi-trend positive">100% Active</span>
+              </div>
+              <div class="kpi-main">
+                <strong>9</strong>
+                <svg class="kpi-spark" viewBox="0 0 90 28" aria-hidden="true">
+                  <polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" points="2,24 16,18 30,20 44,11 58,14 72,6 88,3" />
+                </svg>
+              </div>
+              <small>Industrial AI, ML, BI &amp; Web</small>
+            </div>
+
+            <div class="dash-kpi-card">
+              <div class="kpi-top font-mono">
+                <span>AI &amp; ML MODELS</span>
+                <span class="kpi-trend cyan">8 Systems</span>
+              </div>
+              <div class="kpi-main">
+                <strong>8 / 9</strong>
+                <div class="kpi-mini-bars" aria-hidden="true">
+                  <span style="height:55%"></span><span style="height:80%"></span><span style="height:65%"></span><span
+                    style="height:95%"></span><span style="height:85%"></span>
+                </div>
+              </div>
+              <small>GenAI, CNN, NLP, SARIMAX &amp; Tabular</small>
+            </div>
+
+            <div class="dash-kpi-card">
+              <div class="kpi-top font-mono">
+                <span>DOMAIN DISTRIBUTION</span>
+                <span class="kpi-trend indigo">3 Tracks</span>
+              </div>
+              <div class="kpi-split-bar" aria-hidden="true">
+                <span class="seg-ai" style="width:33%" title="AI & GenAI: 3"></span>
+                <span class="seg-data" style="width:56%" title="Data & ML: 5"></span>
+                <span class="seg-web" style="width:11%" title="Full Stack: 1"></span>
+              </div>
+              <div class="kpi-legend font-mono">
+                <span><i class="dot-cyan"></i>AI 33%</span>
+                <span><i class="dot-indigo"></i>Data 56%</span>
+                <span><i class="dot-emerald"></i>Web 11%</span>
+              </div>
+            </div>
+
+            <div class="dash-kpi-card">
+              <div class="kpi-top font-mono">
+                <span>PRIMARY PRODUCTION STACK</span>
+                <span class="kpi-trend positive">Verified</span>
+              </div>
+              <div class="kpi-stack-pills font-mono">
+                <span>Python</span><span>InfluxDB</span><span>LangChain</span><span>Power BI</span>
+              </div>
+              <small>Sustainabyte · Corizo · Imagecon</small>
+            </div>
+          </div>
+
+          <!-- Dashboard Filter Bar -->
+          <div class="dash-filter-row">
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects
+                <span>9</span></button>
+              <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; GenAI
+                <span>3</span></button>
+              <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data &amp; ML
+                <span>5</span></button>
+              <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack
+                <span>1</span></button>
+            </div>
+            <span class="dash-result-count font-mono" id="dashResultCount">Showing 9 of 9 builds</span>
+          </div>
+
+          <!-- Grid View -->
+          <div class="projects-bento" id="projectsGrid">
+            <!-- Featured Wide Card 1 -->
+            <article class="project-card spotlight-card border-beam project-featured reveal" data-category="ai"
+              data-project="dq-engine">
+              <div class="project-top">
+                <span class="project-status status-prod font-mono">● PRODUCTION</span>
+                <span class="project-cat font-mono">AI &amp; DATA PIPELINE · SUSTAINABYTE</span>
+                <button class="project-expand" type="button"
+                  aria-label="Open dashboard for Industrial Data Quality Engine">Inspect ↗</button>
+              </div>
+              <div class="project-visual-strip font-mono" aria-hidden="true">
+                <span>Telemetry</span><span class="arrow">→</span><span>Quality Rules</span><span
+                  class="arrow">→</span><span>Valid / Warn / Invalid</span><span class="arrow">→</span><span>InfluxDB</span>
+              </div>
+              <h3>Industrial Data Quality &amp; Analytics Engine</h3>
+              <p>End-to-end sensor telemetry pipeline validating missing, duplicate, and anomalous readings into
+                valid/warning/invalid tiers with InfluxDB storage and EMS dashboards.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Telemetry Integrity</span><span>3-Tier Gate</span></div>
+                <div class="widget-segmented">
+                  <span class="w-valid" style="width:82%"></span>
+                  <span class="w-warn" style="width:12%"></span>
+                  <span class="w-invalid" style="width:6%"></span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span>Python</span><span>InfluxDB</span><span>Zoho Analytics</span><span>Data Quality</span>
+              </div>
+            </article>
+
+            <!-- Featured Wide Card 2 -->
+            <article class="project-card spotlight-card border-beam project-featured reveal" data-category="ai"
+              data-project="ai-chatbot">
+              <div class="project-top">
+                <span class="project-status status-prod font-mono">● PRODUCTION</span>
+                <span class="project-cat font-mono">GENERATIVE AI · SUSTAINABYTE</span>
+                <button class="project-expand" type="button"
+                  aria-label="Open dashboard for AI-Powered Chatbot Workflows">Inspect ↗</button>
+              </div>
+              <div class="project-visual-strip font-mono" aria-hidden="true">
+                <span>User Prompt</span><span class="arrow">→</span><span>LangGraph Router</span><span
+                  class="arrow">→</span><span>Structured Query</span><span class="arrow">→</span><span>GenAI Insight</span>
+              </div>
+              <h3>AI-Powered Chatbot Workflows</h3>
+              <p>Conversational AI workflows connected to structured analysis pipelines, enabling natural-language
+                querying over operational and analytical datasets.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Query Orchestration</span><span>NL → SQL / Analytics</span></div>
+                <div class="widget-track"><span style="width:92%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>LangChain</span><span>LangGraph</span><span>Google GenAI</span><span>FastAPI</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="ai" data-project="cnn-image">
+              <div class="project-top">
+                <span class="project-status status-val font-mono">● EVALUATED</span>
+                <span class="project-cat font-mono">DEEP LEARNING · IMAGECON</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Deep Learning Image Classification">Inspect ↗</button>
+              </div>
+              <h3>Deep Learning Image Classification (CNN)</h3>
+              <p>Convolutional Neural Network classifier trained on labeled image datasets and benchmarked across
+                accuracy, precision, and recall.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Conv Feature Layers</span><span>Multi-Class</span></div>
+                <div class="widget-track"><span style="width:88%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>TensorFlow</span><span>CNN</span><span>Python</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="data" data-project="fake-news">
+              <div class="project-top">
+                <span class="project-status status-val font-mono">● CLASSIFIER</span>
+                <span class="project-cat font-mono">NLP &amp; CLASSIFICATION</span>
+                <button class="project-expand" type="button" aria-label="View details for Fake News Detection">Inspect
+                  ↗</button>
+              </div>
+              <h3>Fake News Detection</h3>
+              <p>Natural Language Processing model classifying news articles to detect misinformation using TF-IDF feature
+                extraction and supervised ML algorithms.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>TF-IDF Pipeline</span><span>Binary NLP</span></div>
+                <div class="widget-track"><span style="width:90%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>NLP</span><span>Scikit-learn</span><span>Python</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="data" data-project="sarimax">
+              <div class="project-top">
+                <span class="project-status status-val font-mono">● FORECAST</span>
+                <span class="project-cat font-mono">TIME SERIES FORECASTING</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Predictive Forecasting Guide">Inspect ↗</button>
+              </div>
+              <h3>Predictive Forecasting Guide</h3>
+              <p>Statistical time-series forecasting solution leveraging SARIMAX models to capture seasonality and predict
+                future operational trends.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Seasonality Model</span><span>SARIMAX</span></div>
+                <div class="widget-track"><span style="width:86%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>SARIMAX</span><span>Pandas</span><span>Time Series</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="data" data-project="spotify-genre">
+              <div class="project-top">
+                <span class="project-status status-val font-mono">● MAJOR PROJECT</span>
+                <span class="project-cat font-mono">MACHINE LEARNING · CORIZO</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Spotify Song Genre Segmentation">Inspect ↗</button>
+              </div>
+              <h3>Spotify Song Genre Segmentation</h3>
+              <p>Audio-feature ML classifier categorizing Spotify tracks into genres using tempo, energy, valence, and
+                instrumentalness metadata.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Audio Feature Space</span><span>Multi-Genre</span></div>
+                <div class="widget-track"><span style="width:87%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>Scikit-learn</span><span>EDA</span><span>Classification</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="data" data-project="cvd-prediction">
+              <div class="project-top">
+                <span class="project-status status-val font-mono">● MINOR PROJECT</span>
+                <span class="project-cat font-mono">HEALTHCARE ML · CORIZO</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Cardiovascular Disease Prediction">Inspect ↗</button>
+              </div>
+              <h3>Cardiovascular Disease Prediction</h3>
+              <p>Predictive risk-screening model identifying elevated cardiovascular disease risk from clinical indicators
+                to support early intervention.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Clinical Screening</span><span>Recall Focus</span></div>
+                <div class="widget-track"><span style="width:89%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>Python</span><span>ML Modeling</span><span>Healthcare</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="data" data-project="powerbi-dashboard">
+              <div class="project-top">
+                <span class="project-status status-prod font-mono">● BI SUITE</span>
+                <span class="project-cat font-mono">BUSINESS INTELLIGENCE</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Data Analytics KPI Dashboard">Inspect ↗</button>
+              </div>
+              <h3>Data Analytics KPI Dashboard</h3>
+              <p>Interactive Power BI executive dashboard transforming multi-table business datasets into dynamic KPI
+                scorecards and drill-down visuals.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>Executive Reporting</span><span>DAX Measures</span></div>
+                <div class="widget-track"><span style="width:94%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>Power BI</span><span>DAX</span><span>Analytics</span>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="fullstack" data-project="task-app">
+              <div class="project-top">
+                <span class="project-status status-prod font-mono">● DEPLOYED</span>
+                <span class="project-cat font-mono">FULL STACK · IDM TECH PARK</span>
+                <button class="project-expand" type="button"
+                  aria-label="View details for Full-Stack Task Management Application">Inspect ↗</button>
+              </div>
+              <h3>Full-Stack Task Management App</h3>
+              <p>End-to-end task management web application with responsive UI, backend APIs, and persistent relational
+                database workflows.</p>
+              <div class="dash-widget-bar" aria-hidden="true">
+                <div class="widget-meta font-mono"><span>REST + Relational DB</span><span>CRUD Ready</span></div>
+                <div class="widget-track"><span style="width:91%"></span></div>
+              </div>
+              <div class="project-tags">
+                <span>React.js</span><span>Node.js</span><span>MySQL</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Compact Matrix Table View -->
+          <div class="dash-table-wrap is-hidden" id="projectsTableWrap">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Project Name</th>
+                  <th>Domain</th>
+                  <th>Organization</th>
+                  <th>Core Stack</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="projectsTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="dash-empty is-hidden" id="dashEmptyState">
+            <p class="font-mono">No matching projects found. Clear search or switch category filter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: SKILLS MATRIX -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">04 / CAPABILITIES</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+          <p class="section-lead">
+            Organized across four core engineering pillars—spanning generative AI orchestration, analytical BI
+            storytelling, backend APIs, and time-series databases.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group spotlight-card reveal">
+            <div class="skill-header">
+              <span class="skill-icon">🤖</span>
+              <div>
+                <h3>AI, GenAI &amp; Deep Learning</h3>
+                <p>LLMs, agentic workflows, NLP &amp; neural networks</p>
+              </div>
+              <span class="skill-count font-mono">9 tools</span>
+            </div>
+            <div class="skill-pills">
+              <span>LangChain</span><span>LangGraph</span><span>Google GenAI</span>
+              <span>PyTorch</span><span>TensorFlow</span><span>CNN</span>
+              <span>Scikit-learn</span><span>NLP</span><span>SARIMAX</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal">
+            <div class="skill-header">
+              <span class="skill-icon">📊</span>
+              <div>
+                <h3>Data Science &amp; BI Analytics</h3>
+                <p>Data cleaning, validation, telemetry &amp; executive dashboards</p>
+              </div>
+              <span class="skill-count font-mono">9 tools</span>
+            </div>
+            <div class="skill-pills">
+              <span>Pandas</span><span>NumPy</span><span>Power BI</span>
+              <span>Tableau</span><span>Zoho Analytics</span><span>Matplotlib</span>
+              <span>Seaborn</span><span>Excel</span><span>Data Quality</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal">
+            <div class="skill-header">
+              <span class="skill-icon">⚡</span>
+              <div>
+                <h3>Programming &amp; Web Stack</h3>
+                <p>High-speed Python APIs, backends &amp; responsive interfaces</p>
+              </div>
+              <span class="skill-count font-mono">10 tools</span>
+            </div>
+            <div class="skill-pills">
+              <span>Python</span><span>FastAPI</span><span>Flask</span>
+              <span>Laravel</span><span>PHP</span><span>React.js</span>
+              <span>Node.js</span><span>JavaScript</span><span>HTML5 / CSS3</span>
+              <span>C / C++</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal">
+            <div class="skill-header">
+              <span class="skill-icon">🗄️</span>
+              <div>
+                <h3>Databases &amp; Tooling</h3>
+                <p>Time-series storage, SQL modeling &amp; developer workflow</p>
+              </div>
+              <span class="skill-count font-mono">6 tools</span>
+            </div>
+            <div class="skill-pills">
+              <span>InfluxDB</span><span>MySQL</span><span>Git &amp; GitHub</span>
+              <span>Jupyter Notebook</span><span>VS Code</span><span>UI/UX Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: CERTIFICATIONS WITH LIGHTBOX -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">05 / CREDENTIALS</span>
+          <h2 class="section-title">Verified Certifications</h2>
+          <p class="section-lead">
+            Industry-recognized credentials in Data Science, Deep Learning, Cloud Computing, Full-Stack Development,
+            and Networking. Click any certificate to inspect it in high resolution.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="corizo.jpg"
+            data-cert-title="Corizo Internship – Data Science &amp; AI"
+            data-cert-desc="Hands-on ML internship covering cardiovascular risk &amp; Spotify genre classification">
+            <div class="cert-media"><img src="corizo.jpg" alt="Corizo Internship Data Science Certificate"
+                loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">INTERNSHIP</span>
+              <h3>Corizo – Data Science</h3>
+              <p class="cert-desc">Applied ML &amp; predictive modeling</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="DL.jpg"
+            data-cert-title="Introduction to Deep Learning Certification"
+            data-cert-desc="Neural network architectures, backpropagation &amp; visual classification">
+            <div class="cert-media"><img src="DL.jpg" alt="Deep Learning Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">AI / DL</span>
+              <h3>Deep Learning</h3>
+              <p class="cert-desc">Neural nets &amp; CNN training</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="DA.jpg"
+            data-cert-title="Data Analytics Certification"
+            data-cert-desc="Statistical analysis, data wrangling &amp; business intelligence reporting">
+            <div class="cert-media"><img src="DA.jpg" alt="Data Analytics Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">ANALYTICS</span>
+              <h3>Data Analytics</h3>
+              <p class="cert-desc">EDA, KPIs &amp; visual storytelling</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="Cloud.jpg"
+            data-cert-title="CompTIA Cloud+ Advanced Certification"
+            data-cert-desc="Cloud infrastructure deployment, security &amp; scalability principles">
+            <div class="cert-media"><img src="Cloud.jpg" alt="Cloud Computing Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">CLOUD</span>
+              <h3>Cloud Computing</h3>
+              <p class="cert-desc">Cloud architecture &amp; operations</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="python.jpg"
+            data-cert-title="Python Programming Certification"
+            data-cert-desc="Core Python data structures, automation &amp; analytical scripting">
+            <div class="cert-media"><img src="python.jpg" alt="Python Programming Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">PROGRAMMING</span>
+              <h3>Python Programming</h3>
+              <p class="cert-desc">Scripting &amp; algorithmic logic</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="idm.jpg"
+            data-cert-title="Full Stack Web Development &amp; Digital Marketing"
+            data-cert-desc="Frontend/backend web application engineering and digital growth workflows">
+            <div class="cert-media"><img src="idm.jpg" alt="IDM Tech Park Certification" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">WEB &amp; GROWTH</span>
+              <h3>Full Stack / Digital Marketing</h3>
+              <p class="cert-desc">End-to-end web app delivery</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="c.jpg"
+            data-cert-title="C Programming Certification"
+            data-cert-desc="Foundational systems logic, memory management &amp; procedural programming">
+            <div class="cert-media"><img src="c.jpg" alt="C Programming Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">FOUNDATIONS</span>
+              <h3>C Programming</h3>
+              <p class="cert-desc">Algorithms &amp; memory fundamentals</p>
+            </div>
+          </button>
+
+          <button class="cert-card spotlight-card reveal" type="button" data-cert-src="NE.jpg"
+            data-cert-title="Networking Certification"
+            data-cert-desc="Network protocols, routing architecture &amp; security defense basics">
+            <div class="cert-media"><img src="NE.jpg" alt="Networking Certificate" loading="lazy"></div>
+            <div class="cert-body">
+              <span class="cert-tag font-mono">INFRASTRUCTURE</span>
+              <h3>Networking</h3>
+              <p class="cert-desc">Protocols &amp; network defense</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">06 / ACADEMICS</span>
+          <h2 class="section-title">Academic Foundation</h2>
+          <p class="section-lead">
+            Formal engineering specialization in Artificial Intelligence &amp; Data Science backed by consistent
+            academic distinction in Mathematics and Computer Science.
+          </p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card spotlight-card border-beam reveal">
+            <div class="edu-top">
+              <span class="edu-year font-mono">2021 – 2025</span>
+              <span class="edu-score">CGPA 8.7 / 10</span>
+            </div>
+            <h3>B.Tech in Artificial Intelligence &amp; Data Science</h3>
+            <p class="edu-school">Sengunthar College of Engineering</p>
+            <p class="edu-detail">Focused on Machine Learning, Deep Learning, Data Engineering, and Applied AI Systems.
+            </p>
+            <div class="edu-bar" aria-hidden="true"><span style="width: 87%;"></span></div>
+          </article>
+
+          <article class="edu-card spotlight-card reveal">
+            <div class="edu-top">
+              <span class="edu-year font-mono">2020 – 2021</span>
+              <span class="edu-score">86%</span>
+            </div>
+            <h3>Higher Secondary (HSC)</h3>
+            <p class="edu-school">Avvaiyar Govt Girls Hr Sec School</p>
+            <p class="edu-detail">Strong quantitative foundation in Mathematics and Computer Science.</p>
+            <div class="edu-bar" aria-hidden="true"><span style="width: 86%;"></span></div>
+          </article>
+
+          <article class="edu-card spotlight-card reveal">
+            <div class="edu-top">
+              <span class="edu-year font-mono">2018 – 2019</span>
+              <span class="edu-score">75%</span>
+            </div>
+            <h3>Secondary School (SSLC)</h3>
+            <p class="edu-school">Avvaiyar Govt Girls Hr Sec School</p>
+            <p class="edu-detail">Completed secondary schooling with distinction in foundational sciences.</p>
+            <div class="edu-bar" aria-hidden="true"><span style="width: 75%;"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">07 / CONNECT</span>
+          <h2 class="section-title">Let's Build Something Intelligent</h2>
+          <p class="section-lead">
+            Looking for an AI/ML Engineer, Data Analyst, or Python Developer? Copy direct contact details or compose
+            a quick inquiry below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info bento-card spotlight-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-intro">Click to copy email or phone instantly, or connect directly on LinkedIn.</p>
+
+            <div class="contact-items">
+              <button class="contact-row" type="button" data-copy="blessmpoff322@gmail.com">
+                <span class="contact-icon">✉</span>
+                <span class="contact-meta">
+                  <small>Email</small>
+                  <strong>blessmpoff322@gmail.com</strong>
+                </span>
+                <span class="copy-hint font-mono">Copy</span>
+              </button>
+
+              <button class="contact-row" type="button" data-copy="+91 9345570322">
+                <span class="contact-icon">📞</span>
+                <span class="contact-meta">
+                  <small>Phone</small>
+                  <strong>+91 93455 70322</strong>
+                </span>
+                <span class="copy-hint font-mono">Copy</span>
+              </button>
+
+              <a class="contact-row" href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank"
+                rel="noopener noreferrer">
+                <span class="contact-icon contact-avatar-icon">
+                  <img src="profile-linkedin.png" alt="Blessy LinkedIn Avatar">
+                </span>
+                <span class="contact-meta">
+                  <small>LinkedIn</small>
+                  <strong>linkedin.com/in/blessy-mp-072239349</strong>
+                </span>
+                <span class="copy-hint font-mono">Open ↗</span>
+              </a>
+
+              <div class="contact-row static">
+                <span class="contact-icon">📍</span>
+                <span class="contact-meta">
+                  <small>Location</small>
+                  <strong>Tamil Nadu, India</strong>
+                </span>
+                <span class="copy-hint font-mono">IST</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form bento-card spotlight-card reveal" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-row">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="jane@company.com" required>
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4"
+                placeholder="Hi Blessy, we'd love to discuss an AI / Data Analytics opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-glow magnetic-btn full-width">
+              <span>Compose Email</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">BP</span>
+        <p>© 2026 <strong>Blessy Margreat Priscilla J</strong> · AI &amp; Data Analytics Portfolio.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+      <a href="#hero" class="back-to-top font-mono">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Command Palette / Interactive Menu Directory Modal (Ctrl+K / Cmd+K) -->
+  <div class="modal-backdrop cmd-backdrop" id="commandPalette" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Portfolio Menu Directory">
+    <div class="cmd-modal">
+      <div class="cmd-search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="text" id="cmdInput" placeholder="Search sections, skills, or quick actions..." autocomplete="off">
+        <button type="button" class="cmd-esc font-mono" id="cmdClose">ESC</button>
+      </div>
+
+      <div class="cmd-body" id="cmdList">
+        <div class="cmd-group-label font-mono">SECTIONS &amp; DESCRIPTIONS</div>
+        <button class="cmd-item" type="button" data-jump="#hero">
+          <span class="cmd-num font-mono">00</span>
+          <span class="cmd-info">
+            <strong>Hero &amp; Introduction</strong>
+            <small>Interactive neural constellation, role cycler &amp; 3D holographic card</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#about">
+          <span class="cmd-num font-mono">01</span>
+          <span class="cmd-info">
+            <strong>About &amp; Live Data Quality Simulator</strong>
+            <small>Bio, 8.7 CGPA metrics, competencies &amp; InfluxDB telemetry stream demo</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#experience">
+          <span class="cmd-num font-mono">02</span>
+          <span class="cmd-info">
+            <strong>Career &amp; Industrial Experience</strong>
+            <small>Sustainabyte Technologies, Goxler Ed Tech, Veerana &amp; SYSTECH timeline</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#projects">
+          <span class="cmd-num font-mono">03</span>
+          <span class="cmd-info">
+            <strong>Featured Projects</strong>
+            <small>9 filterable builds across AI/GenAI, Machine Learning, BI &amp; Full Stack</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#skills">
+          <span class="cmd-num font-mono">04</span>
+          <span class="cmd-info">
+            <strong>Technical Arsenal &amp; Skills</strong>
+            <small>LangChain, LangGraph, PyTorch, InfluxDB, Power BI, FastAPI &amp; Python</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#certificates">
+          <span class="cmd-num font-mono">05</span>
+          <span class="cmd-info">
+            <strong>Verified Certifications</strong>
+            <small>8 credentials in Data Science, Deep Learning, Cloud &amp; Full Stack</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#education">
+          <span class="cmd-num font-mono">06</span>
+          <span class="cmd-info">
+            <strong>Academic Education</strong>
+            <small>B.Tech AI &amp; Data Science (8.7 CGPA), HSC (86%) &amp; SSLC (75%)</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-jump="#contact">
+          <span class="cmd-num font-mono">07</span>
+          <span class="cmd-info">
+            <strong>Contact &amp; Direct Channels</strong>
+            <small>One-click copy email/phone, LinkedIn &amp; direct email composer</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+
+        <div class="cmd-group-label font-mono">QUICK ACTIONS</div>
+        <button class="cmd-item" type="button" data-action="theme">
+          <span class="cmd-num font-mono">⚡</span>
+          <span class="cmd-info">
+            <strong>Switch Color Theme</strong>
+            <small>Toggle between Midnight Aurora (Dark) and Daylight Glass (Light)</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <button class="cmd-item" type="button" data-action="copy-email">
+          <span class="cmd-num font-mono">✉</span>
+          <span class="cmd-info">
+            <strong>Copy Email Address</strong>
+            <small>blessmpoff322@gmail.com</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <a class="cmd-item" href="Blessy%20Margreat%20Priscilla%20J%20-AiMl.docx"
+          download="Blessy Margreat Priscilla J -AiMl.docx">
+          <span class="cmd-num font-mono">📄</span>
+          <span class="cmd-info">
+            <strong>Download New AI &amp; DS Resume (.docx)</strong>
+            <small>Latest 2026 AI/ML, Data Analytics &amp; Python Resume</small>
+          </span>
+          <span class="cmd-arrow">↓</span>
+        </a>
+        <button class="cmd-item" type="button" data-action="open-resume">
+          <span class="cmd-num font-mono">👁</span>
+          <span class="cmd-info">
+            <strong>Preview / Print AI &amp; DS Resume &amp; Cover Letter</strong>
+            <small>View full formatted 2026 Resume or save as PDF</small>
+          </span>
+          <span class="cmd-arrow">↵</span>
+        </button>
+        <a class="cmd-item" href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank"
+          rel="noopener noreferrer">
+          <span class="cmd-num font-mono">in</span>
+          <span class="cmd-info">
+            <strong>Open LinkedIn Profile</strong>
+            <small>linkedin.com/in/blessy-mp-072239349</small>
+          </span>
+          <span class="cmd-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive AI & DS Resume + Cover Letter Viewer Modal -->
+  <div class="modal-backdrop" id="resumeModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="resumeModalTitle">
+    <div class="modal-card resume-modal-card">
+      <div class="resume-modal-header">
+        <div>
+          <span class="modal-eyebrow font-mono">NEW 2026 AI &amp; DS CREDENTIAL SUITE</span>
+          <h3 id="resumeModalTitle">Blessy Margreat Priscilla J — AI &amp; DS Resume</h3>
+        </div>
+        <div class="resume-modal-actions">
+          <a href="Blessy%20Margreat%20Priscilla%20J%20-AiMl.docx" download="Blessy Margreat Priscilla J -AiMl.docx"
+            class="btn btn-sm btn-primary">Download .docx</a>
+          <button type="button" class="btn btn-sm btn-glass" id="printResumeBtn">Print / Save PDF</button>
+          <button class="modal-close resume-close-inline" id="resumeModalClose" type="button"
+            aria-label="Close resume preview">✕</button>
+        </div>
+      </div>
+
+      <div class="resume-tabs" role="tablist">
+        <button type="button" class="resume-tab active" data-rtab="resume" role="tab" aria-selected="true">AI &amp; DS
+          Resume</button>
+        <button type="button" class="resume-tab" data-rtab="cover" role="tab" aria-selected="false">Application Cover
+          Letter</button>
+      </div>
+
+      <div class="resume-doc-body" id="resumePrintable">
+        <!-- Resume Pane -->
+        <div class="resume-pane active" id="paneResume">
+          <div class="rdoc-head">
+            <h2>BLESSY MARGREAT PRISCILLA J</h2>
+            <p>Tamil Nadu, India · +91 93455 70322 · blessmpoff322@gmail.com · <a
+                href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank"
+                rel="noopener noreferrer">linkedin.com/in/blessy-mp-072239349 ↗</a></p>
+          </div>
+
+          <div class="rdoc-section">
+            <h4>PROFESSIONAL SUMMARY</h4>
+            <p>AI &amp; Data Analytics professional with a B.Tech in Artificial Intelligence and Data Science (CGPA:
+              8.7/10) and hands-on experience in industrial data workflows, AI chatbot development, data quality
+              validation, and analytics. At Sustainabyte Technologies, contributed to AI-powered chatbot workflows and
+              an industrial Data Quality Engine, including sensor-data cleaning, validation, classification, and InfluxDB
+              storage. Interested in AI/ML, Data Analytics, and Python development roles.</p>
+          </div>
+
+          <div class="rdoc-section">
+            <h4>CORE COMPETENCIES</h4>
+            <p>AI Chatbot Development · Industrial Data Quality · Data Cleaning &amp; Validation · Sensor Data
+              Classification · Data Analytics · Machine Learning · InfluxDB Data Handling</p>
+          </div>
+
+          <div class="rdoc-section">
+            <h4>PROFESSIONAL EXPERIENCE</h4>
+            <div class="rdoc-item">
+              <div class="rdoc-item-head"><strong>AI &amp; Data Analytics Trainee — Sustainabyte Technologies</strong><span>May
+                  2026 – Nov 2026 · 6 months</span></div>
+              <ul>
+                <li>Contributed to developing AI-powered chatbots and supporting data integration and analysis workflows
+                  for user queries.</li>
+                <li>Worked on an industrial Data Quality Engine to validate incoming sensor data and identify missing,
+                  duplicate, inconsistent, or invalid readings.</li>
+                <li>Implemented and supported data classification workflows separating records into valid, warning, and
+                  invalid categories.</li>
+                <li>Stored verified records in local InfluxDB and supported industrial/EMS analysis using Python,
+                  InfluxDB, and Zoho Analytics.</li>
+              </ul>
+            </div>
+            <div class="rdoc-item">
+              <div class="rdoc-item-head"><strong>Software Developer — Goxler Ed Tech</strong><span>May 2024 – Nov
+                  2025</span></div>
+              <ul>
+                <li>Mentored learners in Artificial Intelligence, Data Analytics, and Python through guided sessions and
+                  hands-on projects.</li>
+              </ul>
+            </div>
+            <div class="rdoc-item">
+              <div class="rdoc-item-head"><strong>Data Analyst — Veerana Project's@24</strong><span>2023 – 2024</span></div>
+              <ul>
+                <li>Analyzed raw datasets to uncover patterns and applied statistical analysis, visualization, and
+                  predictive modeling.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rdoc-section">
+            <h4>TECHNICAL SKILLS</h4>
+            <p><strong>Programming:</strong> Python, C++, PHP · <strong>Web &amp; Backend:</strong> Laravel, Flask,
+              FastAPI, HTML, CSS, Node.js · <strong>AI &amp; ML:</strong> Machine Learning, Deep Learning, CNN, PyTorch,
+              TensorFlow · <strong>Data &amp; BI:</strong> Pandas, NumPy, Excel, Power BI, Tableau, Zoho Analytics ·
+              <strong>Databases:</strong> MySQL, InfluxDB · <strong>AI Frameworks:</strong> LangChain, LangGraph,
+              Google GenAI</p>
+          </div>
+
+          <div class="rdoc-section">
+            <h4>EDUCATION</h4>
+            <div class="rdoc-item-head"><strong>B.Tech – Artificial Intelligence and Data Science · Sengunthar College
+                of Engineering</strong><span>2021–2025 · CGPA: 8.7/10</span></div>
+          </div>
+        </div>
+
+        <!-- Cover Letter Pane -->
+        <div class="resume-pane" id="paneCover">
+          <div class="rdoc-head">
+            <h2>BLESSY MARGREAT PRISCILLA J</h2>
+            <p>Tamil Nadu, India · +91 93455 70322 · blessmpoff322@gmail.com · <a
+                href="https://www.linkedin.com/in/blessy-mp-072239349" target="_blank"
+                rel="noopener noreferrer">LinkedIn Profile ↗</a></p>
+          </div>
+          <div class="rdoc-letter">
+            <p class="font-mono">03 December 2026</p>
+            <p><strong>Hiring Manager / Recruitment Team</strong></p>
+            <p><strong>Subject: Application for an AI/ML, Data Analytics, or Python Development Role</strong></p>
+            <p>Dear Hiring Manager,</p>
+            <p>I am writing to express my interest in suitable opportunities in Artificial Intelligence and Machine
+              Learning, Data Analytics, or Python Development within your organization. I hold a B.Tech in Artificial
+              Intelligence and Data Science from Sengunthar College of Engineering, with a CGPA of 8.7/10, and have
+              practical experience working with AI-enabled applications, industrial data workflows, and analytics.</p>
+            <p>During my six-month tenure as an AI &amp; Data Analytics Trainee at Sustainabyte Technologies, I
+              contributed to AI-powered chatbot workflows and an industrial Data Quality Engine. My work included
+              cleaning and validating sensor data, identifying missing, duplicate, inconsistent, and invalid readings,
+              classifying records into valid, warning, and invalid categories, and storing verified data in InfluxDB.
+              I also supported industrial and Energy Management System (EMS) data analysis and dashboard activities using
+              Python, InfluxDB, and Zoho Analytics.</p>
+            <p>My previous experience as a Software Developer at Goxler Ed Tech strengthened my ability to explain
+              technical concepts and mentor learners in Artificial Intelligence, Data Analytics, and Python. I have
+              also worked on data analysis and predictive modelling, along with academic projects involving CNN-based
+              image classification, cardiovascular disease prediction, Spotify genre classification, and a full-stack
+              task management application.</p>
+            <p>My technical toolkit includes Python, C++, Pandas, NumPy, Machine Learning, Deep Learning, CNNs, PyTorch,
+              TensorFlow, Flask, FastAPI, Laravel, MySQL, InfluxDB, and analytics tools such as Excel, Power BI,
+              Tableau, and Zoho Analytics. Thank you for considering my application.</p>
+            <p>Yours sincerely,<br><strong>Blessy Margreat Priscilla J</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Dashboard Inspector Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-card modal-dashboard-card">
+      <button class="modal-close" id="projectModalClose" type="button" aria-label="Close project details">✕</button>
+      <div class="modal-dash-head">
+        <span class="modal-eyebrow font-mono" id="modalCategory"></span>
+        <span class="project-status status-prod font-mono" id="modalStatus">● ACTIVE</span>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-kpi-grid" id="modalKpis"></div>
+
+      <div class="modal-section">
+        <h4 class="font-mono">ARCHITECTURE FLOW</h4>
+        <div class="modal-arch-flow font-mono" id="modalArch"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="font-mono">KEY HIGHLIGHTS</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="project-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop lightbox" id="certLightbox" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="lightboxTitle">
+    <div class="lightbox-inner">
+      <button class="modal-close" id="lightboxClose" type="button" aria-label="Close certificate preview">✕</button>
+      <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Previous certificate">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption id="lightboxTitle"></figcaption>
+        <p class="lightbox-sub" id="lightboxDesc"></p>
+      </figure>
+      <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Next certificate">›</button>
+    </div>
+  </div>
+
+  <!-- Smart Mini Blessy Avatar Guide -->
+  <aside class="blessy-bot" id="blessyBot" aria-label="Smart Mini Blessy AI Guide">
+    <!-- Floating Context Speech Bubble -->
+    <div class="bot-bubble" id="botBubble" role="status" aria-live="polite">
+      <button type="button" class="bot-bubble-close" id="botBubbleClose" aria-label="Dismiss tip">✕</button>
+      <span class="bot-bubble-tag font-mono" id="botSectionTag">00 · WELCOME</span>
+      <p id="botSectionText">Hi! I'm Mini Blessy. Scroll anywhere and I'll explain each section, or click me to ask questions!</p>
+    </div>
+
+    <!-- Expandable Glass Chat Panel -->
+    <div class="bot-panel" id="botPanel" aria-hidden="true">
+      <div class="bot-panel-head">
+        <div class="bot-head-user">
+          <img src="portrait-hero.jpg" alt="Mini Blessy Avatar">
+          <div>
+            <strong>Mini Blessy <span class="font-mono">.ai</span></strong>
+            <small><i class="bot-online-dot"></i> Portfolio Tour &amp; Q&amp;A</small>
+          </div>
+        </div>
+        <button type="button" class="bot-panel-close" id="botPanelClose" aria-label="Minimize Mini Blessy">✕</button>
+      </div>
+
+      <div class="bot-messages" id="botMessages">
+        <div class="bot-msg bot-msg-ai">
+          <p>Vanakkam &amp; Welcome! I'm <strong>Mini Blessy</strong> — ask me about my Sustainabyte Data Quality Engine, AI Chatbots, ML projects, skills, or resume.</p>
+        </div>
+      </div>
+
+      <div class="bot-quick-chips" id="botQuickChips">
+        <button type="button" data-q="who">Who is Blessy?</button>
+        <button type="button" data-q="sustainabyte">Sustainabyte Work</button>
+        <button type="button" data-q="projects">Top Projects</button>
+        <button type="button" data-q="skills">Tech Stack</button>
+        <button type="button" data-q="resume">AI &amp; DS Resume</button>
+        <button type="button" data-q="linkedin">LinkedIn</button>
+      </div>
+
+      <form class="bot-input-row" id="botForm">
+        <input type="text" id="botInput" placeholder="Ask Mini Blessy anything..." autocomplete="off">
+        <button type="submit" aria-label="Send question">➤</button>
+      </form>
+    </div>
+
+    <!-- Floating Animated Mini Avatar Trigger -->
+    <button type="button" class="bot-avatar-btn" id="botTrigger" aria-expanded="false"
+      aria-label="Open Smart Mini Blessy Avatar Guide" title="Ask Mini Blessy">
+      <span class="bot-ring" aria-hidden="true"></span>
+      <img src="portrait-hero.jpg" alt="Mini Blessy Avatar">
+      <span class="bot-badge font-mono">AI</span>
+    </button>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+blessy-portfolio-export.zip
+.DS_Store
+Thumbs.db
